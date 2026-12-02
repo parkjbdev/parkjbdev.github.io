@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    rect { fill: #fff; } text { fill: #222; }
+    @media (prefers-color-scheme: dark) { rect { fill: #111; } text { fill: #ddd; } }
+  </style>
+  <rect width="32" height="32" rx="4"/>
+  <text x="16" y="23" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" font-weight="bold">p</text>
+</svg>
