@@ -51,6 +51,19 @@ ul { padding-left: 1.5rem; }
 dt { margin-top: 0.75rem; }
 dd { margin-left: 1.5rem; color: var(--muted); }
 
+.meta { color: var(--muted); font-weight: normal; font-size: 0.875rem; }
+
+code { font: inherit; }
+
+.cv { list-style: none; padding: 0; margin: 0; }
+.cv li {
+  display: grid;
+  grid-template-columns: 10ch 1fr;
+  gap: 1ch;
+}
+.cv li + li { margin-top: 0.25rem; }
+.cv .when { color: var(--muted); }
+
 footer {
   margin-top: 4rem;
   padding-top: 1rem;

@@ -1,58 +1,94 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>parkjbdev</title>
-  <meta name="description" content="parkjbdev — personal page">
+  <title>Jongbeum Park</title>
+  <meta name="description" content="Systems software developer. Operating systems, virtualization, memory systems.">
   <link rel="canonical" href="https://parkjbdev.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://parkjbdev.github.io/">
-  <meta property="og:title" content="parkjbdev">
-  <meta property="og:description" content="parkjbdev — personal page">
+  <meta property="og:title" content="Jongbeum Park">
+  <meta property="og:description" content="Systems software developer. Operating systems, virtualization, memory systems.">
   <meta name="twitter:card" content="summary">
   <link rel="me" href="https://github.com/parkjbdev">
+  <link rel="me" href="https://git.parkjb.com">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="data:,">
 </head>
 <body>
   <header>
-    <h1>parkjbdev</h1>
-    <p>Software developer.</p>
+    <h1>Jongbeum Park</h1>
+    <p>Systems software developer.</p>
   </header>
 
   <main>
     <section id="about">
       <h2>About</h2>
       <p>
-        <!-- TODO: 한두 줄 자기소개 -->
-        I write software.
+        I work on low-level software: operating systems, virtualization,
+        and memory systems. Mostly in Rust and C, mostly on ARM.
       </p>
     </section>
 
     <section id="projects">
       <h2>Projects</h2>
       <dl>
-        <!-- TODO: 프로젝트 추가. 형식:
-        <dt><a href="https://github.com/parkjbdev/REPO">repo-name</a></dt>
-        <dd>한 줄 설명.</dd>
-        -->
-        <dt><a href="https://github.com/parkjbdev/parkjbdev.github.io">parkjbdev.github.io</a></dt>
-        <dd>This site.</dd>
+        <dt><a href="https://git.parkjb.com/cosmos">cosmos</a> <span class="meta">Rust, AArch64 &middot; 2024&ndash;</span></dt>
+        <dd>
+          Bare-metal AArch64 kernel on QEMU <code>virt</code>. Linux-style boot,
+          2-level page tables with 64KB granule, GICv3 interrupt handling,
+          PL011 UART driver, Device Tree parsing.
+        </dd>
+
+        <dt>Adaptive Cruise Control <span class="meta">AUTOSAR, CAN &middot; 2026</span></dt>
+        <dd>
+          Team lead of four. ACC on an NXP ECU with camera + LiDAR fusion
+          over a 3-node CAN network, developed under ISO 26262 and ASPICE 4.0.
+          1st place, SeSAC Hyundai NGV final project.
+        </dd>
       </dl>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul class="cv">
+        <li><span class="when">2026&ndash;</span><span>Software Engineering Intern, PERSEUS</span></li>
+        <li><span class="when">2023&ndash;2024</span><span>Undergraduate Research Intern, System Software Lab, Ajou University</span></li>
+        <li><span class="when">2022</span><span>Developer, Information Management Team, Hanyang University Seoul Hospital</span></li>
+        <li><span class="when">2020</span><span>Research Assistant, Dept. of Orthopedics, Hanyang University College of Medicine</span></li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul class="cv">
+        <li><span class="when">2018&ndash;2025</span><span>B.S. Electrical and Computer Engineering, B.S. Software and Computer Engineering, Ajou University</span></li>
+      </ul>
+    </section>
+
+    <section id="awards">
+      <h2>Awards</h2>
+      <ul class="cv">
+        <li><span class="when">2026</span><span>1st Place, SeSAC Hyundai NGV Final Project</span></li>
+        <li><span class="when">2022</span><span>Representative Director's Award (HL), Autonomous Mobility Competition</span></li>
+        <li><span class="when">2022</span><span>President's Award (WEVCA), Int'l University Autonomous Driving Competition</span></li>
+        <li><span class="when">2022</span><span>Grand Prize, Virtual Environment Autonomous Driving Competition</span></li>
+      </ul>
     </section>
 
     <section id="contact">
       <h2>Contact</h2>
       <ul>
+        <li><a href="mailto:dev@parkjb.com">dev@parkjb.com</a></li>
+        <li><a rel="me" href="https://git.parkjb.com">git.parkjb.com</a></li>
         <li><a rel="me" href="https://github.com/parkjbdev">github.com/parkjbdev</a></li>
-        <!-- TODO: <li><a href="mailto:you@example.com">you@example.com</a></li> -->
       </ul>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 parkjbdev</p>
+    <p>&copy; 2026 Jongbeum Park</p>
   </footer>
 </body>
 </html>
