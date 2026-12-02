@@ -64,6 +64,7 @@ code { font: inherit; }
 .cv li + li { margin-top: 0.25rem; }
 .cv .when { color: var(--muted); }
 
+
 footer {
   margin-top: 4rem;
   padding-top: 1rem;
