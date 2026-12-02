@@ -58,3 +58,20 @@ footer {
   color: var(--muted);
   font-size: 0.875rem;
 }
+
+p, dd, li { text-wrap: pretty; }
+
+a:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+@media print {
+  :root { --fg: #000; --muted: #444; --bg: #fff; --link: #000; }
+  html { font-size: 11pt; }
+  body { max-width: none; padding: 0; }
+  a { text-decoration: none; }
+  a[href^="http"]::after { content: " <" attr(href) ">"; color: var(--muted); }
+  section { break-inside: avoid; }
+}
